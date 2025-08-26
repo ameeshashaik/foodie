@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Bites - Gourmet Food Delivered</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" xintegrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+   
+    <header class="bg-white sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+            
+            <div class="flex items-center">
+                <img src="image/logo.png" alt="Fresh Bites Logo" class="h-11 -full">
+                <a href="#home" class="ml-2 text-2xl font-bold text-gray-900 hover:text-red-500 transition-colors">Fresh Bites</a>
+            </div>
+
+            
+            <ul class="hidden md:flex space-x-6 font-medium">
+                <li><a href="#home" class="hover:text-red-500 transition-colors">Home</a></li>
+                <li><a href="#about" class="hover:text-red-500 transition-colors">About</a></li>
+                <li><a href="#menu" class="hover:text-red-500 transition-colors">Menu</a></li>
+                <li><a href="#gallery" class="hover:text-red-500 transition-colors">Gallery</a></li>
+                <li><a href="#review" class="hover:text-red-500 transition-colors">Review</a></li>
+                <li><a href="#order" class="hover:text-red-500 transition-colors">Order</a></li>
+            </ul>
+
+            
+            <div class="hidden md:flex space-x-4 text-gray-600">
+                <i class="fa-solid fa-magnifying-glass hover:text-red-500 transition-colors cursor-pointer"></i>
+                <i class="fa-solid fa-heart hover:text-red-500 transition-colors cursor-pointer"></i>
+                <i class="fa-solid fa-cart-shopping hover:text-red-500 transition-colors cursor-pointer"></i>
+            </div>
+
+            
+            <button id="mobile-menu-btn" class="md:hidden text-gray-600 hover:text-red-500 transition-colors">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </nav>
+
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-4">
+            <ul class="flex flex-col items-center space-y-4 font-medium">
+                <li><a href="#home" class="hover:text-red-500 transition-colors">Home</a></li>
+                <li><a href="#about" class="hover:text-red-500 transition-colors">About</a></li>
+                <li><a href="#menu" class="hover:text-red-500 transition-colors">Menu</a></li>
+                <li><a href="#gallery" class="hover:text-red-500 transition-colors">Gallery</a></li>
+                <li><a href="#review" class="hover:text-red-500 transition-colors">Review</a></li>
+                <li><a href="#order" class="hover:text-red-500 transition-colors">Order</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="home" class="relative bg-gradient-to-r from-red-100 to-orange-100 py-20 min-h-screen flex items-center justify-center">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-12 text-center md:text-left">
+                <!-- Text Content -->
+                <div class="md:w-1/2 animate-fade-in-down">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900">
+                        Get Fresh<span class="text-red-500"> Food</span><br>in an Easy Way
+                    </h1>
+                    <p class="mt-4 text-lg text-gray-600 max-w-lg mx-auto md:mx-0">
+                        Welcome to Fresh Bites, where every meal is a celebration of taste and freshness. We bring together the finest ingredients to craft dishes that delight your senses.
+                    </p>
+                    <a href="#order" class="inline-block mt-8 px-8 py-3 bg-red-500 text-white font-semibold rounded-full shadow-lg hover:bg-red-600 transition-all transform hover:scale-105">
+                        Order Now <i class="fa-solid fa-angle-right ml-2"></i>
+                    </a>
+                </div>
+               
+                <div class="md:w-1/2 relative flex justify-center items-center mt-12 md:mt-0">
+                    <img src="image/main_img.png" alt="Delicious Fresh Food" class="w-full max-w-md md:max-w-none -full shadow-2xl animate-spin-slow">
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-12"><span>About</span> Us</h2>
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+                    <div class="lg:w-1/2 flex justify-center animate-fade-in-left">
+                        <img src="image/Food-Plate.png" alt="Food Plate" class="rounded-3xl shadow-lg">
+                    </div>
+                    <div class="lg:w-1/2 mt-8 lg:mt-0 animate-fade-in-right">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">Why Choose Us?</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            At Fresh Bites, food is more than just taste—it’s our passion. We believe in serving fresh, high-quality meals made with love and care. Our chefs craft every recipe to bring authentic flavors to your plate, from traditional favorites to modern cuisines. With a cozy atmosphere and friendly service, we make dining unforgettable.
+                        </p>
+                        <a href="#order" class="inline-block mt-6 px-6 py-2 bg-red-500 text-white font-semibold rounded-full shadow-md hover:bg-red-600 transition-colors">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="menu" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-12">Our <span class="text-red-500">Menu</span></h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                   
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/buger.jpg" alt="Burger" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Burger</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Fresh, juicy, and loaded with flavor – our burgers are the ultimate treat for every bite.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹60/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/pasta.jpg" alt="Pasta" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Pasta</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Deliciously creamy and perfectly cooked, our pasta is a true comfort food delight.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹40/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+
+                   
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/pizza.jpg" alt="Pizza" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Pizza</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Hot, cheesy, and loaded with toppings – our pizzas are made to satisfy every craving.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹80/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/chocolate_Drink.jpg" alt="Drink" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Drink</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Refreshing, chilled, and full of flavor – our drinks are the perfect match for every meal.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹50/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/lasagna.webp" alt="Lasagna" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Lasagna</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Layered with rich sauce, melted cheese, and tender pasta, our lasagna is baked to perfection.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹60/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/Hot_dog.jpg" alt="Hot Dog" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Hot Dog</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Grilled to perfection and served in soft buns, our hot dogs are a quick bite full of flavor.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹70/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/juse.jpg" alt="Juice" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Juice</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Freshly squeezed and naturally refreshing, our juices are packed with taste and goodness.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹50/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/biryani.webp" alt="Biryani" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Biryani</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Aromatic, flavorful, and cooked with authentic spices – our biryani is a feast in every bite.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹200/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/chocolate.jpg" alt="Chocolate" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Chocolate</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Rich, smooth, and irresistibly sweet – our chocolates melt hearts with every bite.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹30/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/ice_cream.jpg" alt="Ice Cream" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Ice Cream</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Creamy, chilled, and bursting with flavor – our ice creams are the perfect treat for every mood.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹30/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="https://vikalinka.com/wp-content/uploads/2013/11/Chicken-Sun-Dried-Tomato-Pasta-1-Edit.jpg" alt="Spaghetti" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Spaghetti</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Soft, fluffy, and delightfully sweet – our sponge cake melts in your mouth with every bite.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹30/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col items-center text-center">
+                        <div class="relative w-full h-48 mb-4">
+                            <img src="image/sandwich.jpg" alt="Sandwich" class="w-full h-full object-cover rounded-lg">
+                            <i class="fa-solid fa-heart absolute top-2 right-2 text-white bg-red-500 rounded-full p-2 cursor-pointer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Sandwich</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Freshly layered with veggies, cheese, and sauces – our sandwiches are the perfect anytime snack.</p>
+                        <h4 class="text-xl font-bold text-red-500 mt-4">₹100/-</h4>
+                        <div class="flex space-x-1 mt-2 text-yellow-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <a href="#order" class="mt-4 px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition-colors">Order Now</a>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="gallery" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-12">Our <span class="text-red-500">Gallery</span></h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div class="relative rounded-xl overflow-hidden shadow-lg group">
+                        <img src="image/gallary_1.jpg" alt="Club Sandwich" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center p-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                            <h3 class="text-white text-2xl font-bold">Club Sandwich</h3>
+                            <p class="text-gray-200 mt-2 text-sm">A tasty stack of toasted bread, fresh veggies, and juicy layers packed with flavor.</p>
+                            <a href="#order" class="mt-4 px-6 py-2 bg-red-500 text-white font-semibold rounded-full hover:bg-red-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="relative rounded-xl overflow-hidden shadow-lg group">
+                        <img src="image/gallary_2.jpg" alt="Blue Cupcake" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center p-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                            <h3 class="text-white text-2xl font-bold">Blue Frosted Cupcake</h3>
+                            <p class="text-gray-200 mt-2 text-sm">Soft, fluffy cake topped with smooth, creamy blue frosting for a sweet delight.</p>
+                            <a href="#order" class="mt-4 px-6 py-2 bg-red-500 text-white font-semibold rounded-full hover:bg-red-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="relative rounded-xl overflow-hidden shadow-lg group">
+                        <img src="image/gallary_3.jpg" alt="Chocolate Cupcake" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center p-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                            <h3 class="text-white text-2xl font-bold">Chocolate Cupcake</h3>
+                            <p class="text-gray-200 mt-2 text-sm">Rich, moist chocolate cake topped with creamy frosting and choco chips for a perfect treat.</p>
+                            <a href="#order" class="mt-4 px-6 py-2 bg-red-500 text-white font-semibold rounded-full hover:bg-red-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="relative rounded-xl overflow-hidden shadow-lg group">
+                        <img src="image/gallary_4.jpg" alt="Blueberry Oat Bread" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center p-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                            <h3 class="text-white text-2xl font-bold">Blueberry Oat Bread</h3>
+                            <p class="text-gray-200 mt-2 text-sm">Soft, wholesome loaf packed with juicy blueberries and topped with crunchy oats.</p>
+                            <a href="#order" class="mt-4 px-6 py-2 bg-red-500 text-white font-semibold rounded-full hover:bg-red-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="relative rounded-xl overflow-hidden shadow-lg group">
+                        <img src="image/gallary_5.jpg" alt="Veggie Pizza" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center p-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                            <h3 class="text-white text-2xl font-bold">Veggie Pizza</h3>
+                            <p class="text-gray-200 mt-2 text-sm">A cheesy delight topped with fresh veggies, olives, and onions for a burst of flavor.</p>
+                            <a href="#order" class="mt-4 px-6 py-2 bg-red-500 text-white font-semibold rounded-full hover:bg-red-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="relative rounded-xl overflow-hidden shadow-lg group">
+                        <img src="image/gallary_6.jpg" alt="Fruit Layer Cake" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center p-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                            <h3 class="text-white text-2xl font-bold">Fruit Layer Cake</h3>
+                            <p class="text-gray-200 mt-2 text-sm">Rich, creamy layers topped with fresh berries and cherries for a sweet, colorful delight.</p>
+                            <a href="#order" class="mt-4 px-6 py-2 bg-red-500 text-white font-semibold rounded-full hover:bg-red-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="review" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-12">Customer <span class="text-red-500">Review</span></h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center">
+                        <img src="image/vasanthi.jpeg" alt="Vasanthi" class="w-24 h-24 rounded-full mb-4">
+                        <h3 class="text-xl font-bold">Vasanthi</h3>
+                        <div class="flex space-x-1 text-yellow-400 mt-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="text-gray-600 mt-4 leading-relaxed text-sm">I had an amazing experience at this restaurant. The food was fresh, flavorful, and served beautifully. Every dish had the perfect balance of taste and spices. The staff was friendly and attentive throughout my visit. I especially loved the desserts – they were heavenly! Truly one of the best food experiences I’ve had.</p>
+                    </div>
+                    
+                    
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center">
+                        <img src="image/priyanka.jpeg" alt="Priyanka" class="w-24 h-24 rounded-full mb-4">
+                        <h3 class="text-xl font-bold">Priyanka</h3>
+                        <div class="flex space-x-1 text-yellow-400 mt-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="text-gray-600 mt-4 leading-relaxed text-sm">The pizza here is simply outstanding. Cheesy, loaded with toppings, and baked perfectly. The crust had just the right crispness and softness. I also tried their burgers, which were juicy and delicious. The service was quick and the staff polite and cheerful. Definitely a must-visit place for food lovers like me!</p>
+                    </div>
+
+                   
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center">
+                        <img src="image/srija.jpeg" alt="Srija" class="w-24 h-24 rounded-full mb-4">
+                        <h3 class="text-xl font-bold">Srija</h3>
+                        <div class="flex space-x-1 text-yellow-400 mt-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="text-gray-600 mt-4 leading-relaxed text-sm">I ordered biryani and was blown away by the flavor. The aroma, spices, and texture were absolutely perfect. Every spoonful felt like a burst of authentic taste. The portion size was generous and worth the price. The packaging was neat and the food arrived hot. I’ll be ordering again very soon without a doubt.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      
+        <section id="order" class="py-20 bg-red-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-12"><span>Order</span> Now</h2>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-12">
+                    <div class="md:w-1/2 flex justify-center">
+                        <img src="image/order_image.png" alt="Order now" class="rounded-3xl shadow-lg">
+                    </div>
+                    <div class="md:w-1/2 mt-8 md:mt-0">
+                        <form id="order-form" class="bg-white p-8 rounded-xl shadow-lg">
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 font-medium">Name</label>
+                                <input type="text" id="name" placeholder="Your name" class="w-full px-4 py-2 mt-2 border rounded-lg focus:outline-none focus:ring focus:ring-red-200">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 font-medium">Email</label>
+                                <input type="email" id="email" placeholder="Your email" class="w-full px-4 py-2 mt-2 border rounded-lg focus:outline-none focus:ring focus:ring-red-200">
+                            </div>
+                            <div class="mb-4">
+                                <label for="number" class="block text-gray-700 font-medium">Number</label>
+                                <input type="text" id="number" placeholder="Your number" class="w-full px-4 py-2 mt-2 border rounded-lg focus:outline-none focus:ring focus:ring-red-200">
+                            </div>
+                            <div class="mb-4">
+                                <label for="quantity" class="block text-gray-700 font-medium">How Much</label>
+                                <input type="number" id="quantity" placeholder="How many orders" class="w-full px-4 py-2 mt-2 border rounded-lg focus:outline-none focus:ring focus:ring-red-200">
+                            </div>
+                            <div class="mb-4">
+                                <label for="order-name" class="block text-gray-700 font-medium">Your Order</label>
+                                <input type="text" id="order-name" placeholder="Food name" class="w-full px-4 py-2 mt-2 border rounded-lg focus:outline-none focus:ring focus:ring-red-200">
+                            </div>
+                            <div class="mb-4">
+                                <label for="address" class="block text-gray-700 font-medium">Address</label>
+                                <textarea id="address" placeholder="Your address" rows="3" class="w-full px-4 py-2 mt-2 border rounded-lg focus:outline-none focus:ring focus:ring-red-200"></textarea>
+                            </div>
+                            <button type="submit" class="w-full px-4 py-3 bg-red-500 text-white font-semibold rounded-full shadow-md hover:bg-red-600 transition-colors">Order Now</button>
+                        </form>
+                       
+                        <div id="order-message" class="mt-4 p-4 rounded-lg text-center font-semibold hidden"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+            <div class="footer-tag">
+                <h3 class="text-xl font-bold text-white mb-4">Location</h3>
+                <ul class="space-y-2">
+                    <li>Hyderabad</li>
+                    <li>Vikarabad</li>
+                    <li>Khammam</li>
+                    <li>Warangal</li>
+                    <li>Suryapet</li>
+                </ul>
+            </div>
+            <div class="footer-tag">
+                <h3 class="text-xl font-bold text-white mb-4">Quick Link</h3>
+                <ul class="space-y-2">
+                    <li><a href="#home" class="hover:text-red-500 transition-colors">Home</a></li>
+                    <li><a href="#about" class="hover:text-red-500 transition-colors">About</a></li>
+                    <li><a href="#menu" class="hover:text-red-500 transition-colors">Menu</a></li>
+                    <li><a href="#gallery" class="hover:text-red-500 transition-colors">Gallery</a></li>
+                    <li><a href="#order" class="hover:text-red-500 transition-colors">Order</a></li>
+                </ul>
+            </div>
+            <div class="footer-tag">
+                <h3 class="text-xl font-bold text-white mb-4">Contact</h3>
+                <ul class="space-y-2">
+                    <li>9704723985</li>
+                    <li>9392753396</li>
+                    <li>shaikameesha@gmail.com</li>
+                    <li>foodshop123@gmail.com</li>
+                </ul>
+            </div>
+            <div class="footer-tag">
+                <h3 class="text-xl font-bold text-white mb-4">Our Service</h3>
+                <ul class="space-y-2">
+                    <li>Fast Delivery</li>
+                    <li>Easy Payments</li>
+                    <li>24 x 7 Service</li>
+                </ul>
+            </div>
+            <div class="footer-tag">
+                <h3 class="text-xl font-bold text-white mb-4">Follows</h3>
+                <div class="flex space-x-4 text-2xl mt-2">
+                    <a href="#" class="hover:text-red-500 transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-red-500 transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="hover:text-red-500 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-red-500 transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="text-center text-gray-500 mt-8 text-sm">Design by<span class="text-white ml-1">Ameesha</span></p>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle and form submission
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const orderForm = document.getElementById('order-form');
+            const orderMessage = document.getElementById('order-message');
+
+            // Toggle mobile menu visibility
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Handle form submission
+            orderForm.addEventListener('submit', (e) => {
+                e.preventDefault(); // Prevent the default form submission
+
+                // Simple form validation
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const number = document.getElementById('number').value;
+                const orderName = document.getElementById('order-name').value;
+                
+                if (!name || !email || !number || !orderName) {
+                    orderMessage.textContent = 'Please fill out all required fields.';
+                    orderMessage.classList.remove('hidden', 'bg-green-100', 'text-green-700');
+                    orderMessage.classList.add('bg-red-100', 'text-red-700');
+                } else {
+                    orderMessage.textContent = 'Order submitted successfully! We will contact you soon.';
+                    orderMessage.classList.remove('hidden', 'bg-red-100', 'text-red-700');
+                    orderMessage.classList.add('bg-green-100', 'text-green-700');
+                    orderForm.reset(); // Clear the form
+                }
+            });
+        });
+    </script>
+</body>
+</html>
